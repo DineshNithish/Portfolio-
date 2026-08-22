@@ -214,6 +214,7 @@
     position:relative; background:var(--bg-panel); border:1px solid var(--border-soft);
     border-radius:6px; padding:32px; overflow:hidden;
   }
+  .project-card + .project-card{ margin-top:36px; }
   .project-card::before{
     content:''; position:absolute; top:0; left:-100%; width:100%; height:2px;
     background:linear-gradient(90deg, transparent, var(--gold-bright), var(--cyan), transparent);
@@ -350,6 +351,7 @@
             <div class="skill-cat-name">BI &amp; Reporting</div>
             <div class="skill-pills">
               <span class="skill-pill">Power BI</span>
+              <span class="skill-pill">DAX</span>
               <span class="skill-pill">Dashboarding</span>
               <span class="skill-pill">KPI Tracking</span>
               <span class="skill-pill">Excel (Pivot Tables)</span>
@@ -401,6 +403,7 @@
     <section id="projects">
       <div class="eyebrow reveal up">Selected Work</div>
       <h2 class="sec-title reveal up">Projects</h2>
+
       <div class="project-card reveal up">
         <h3>Web-Based Tamil Nadu Government Schemes Information System (AI-Assisted)</h3>
         <div class="project-stack">
@@ -422,6 +425,29 @@
           </div>
         </div>
       </div>
+
+      <div class="project-card reveal up">
+        <h3>DataSpark — Sales Analytics Dashboard</h3>
+        <div class="project-stack">
+          <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Excel/CSV</span>
+          <span class="tag">Data Cleaning</span><span class="tag">Data Visualization</span>
+        </div>
+        <div class="case-study">
+          <div class="case-block">
+            <div class="case-label">Problem</div>
+            <p>Raw sales data spanning countries, categories, products, customers, and gender needed a single view to reveal performance patterns and support business decisions.</p>
+          </div>
+          <div class="case-block">
+            <div class="case-label">Approach</div>
+            <p>Cleaned and transformed the dataset, then built DAX measures for Total Sales, Total Orders, Total Customers, Total Quantity, and Total Profit, backing an interactive Power BI dashboard with KPI cards, slicers, and charts.</p>
+          </div>
+          <div class="case-block">
+            <div class="case-label">Outcome</div>
+            <p>Delivered a self-service dashboard with dynamic filters that surfaces sales trends and product/category performance, enabling faster, data-driven decisions.</p>
+          </div>
+        </div>
+      </div>
+
     </section>
 
     <!-- EDUCATION / CERTS / ACHIEVEMENTS -->
